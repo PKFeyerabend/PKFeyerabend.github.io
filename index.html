@@ -1,0 +1,44 @@
+<!doctype html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Feyerabend Studios</title>
+<style>
+  :root {
+    --bg: #F3F0F7; --surface: #FFFFFF; --text: #23344A; --muted: #56657A; --accent: #B85A24; --line: #DCD3E6;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root { --bg: #15182A; --surface: #1E2238; --text: #E8E6F0; --muted: #A7A9BE; --accent: #F0985C; --line: #33385A; }
+  }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0; background: var(--bg); color: var(--text);
+    font: 17px/1.6 system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+  }
+  main { max-width: 720px; margin: 0 auto; padding: 40px 20px 64px; }
+  h1 { font-size: 2rem; line-height: 1.2; margin: 0 0 8px; }
+  h2 { font-size: 1.2rem; margin: 0 0 4px; }
+  .meta { color: var(--muted); margin: 0 0 28px; }
+  .app { background: var(--surface); border: 1px solid var(--line); border-radius: 16px; padding: 16px 20px; }
+  .app p { margin: 0 0 8px; }
+  .app p:last-child { margin: 0; }
+  a { color: var(--accent); }
+  footer { margin-top: 32px; color: var(--muted); }
+</style>
+</head>
+<body>
+<main>
+  <h1>Feyerabend Studios</h1>
+  <p class="meta">Small, calm apps and games, made by one person.</p>
+
+  <section class="app">
+    <h2>Ember Meadows</h2>
+    <p>A calm game for Android: tap sleepy floating islands awake, patch by patch, and watch grass, flowers, trees and lakes spread across them.</p>
+    <p><a href="https://pkfeyerabend.github.io/embermeadows/privacy.html">Privacy policy</a></p>
+  </section>
+
+  <footer>Contact: <a href="mailto:feyerabendstudios@proton.me">feyerabendstudios@proton.me</a></footer>
+</main>
+</body>
+</html>
