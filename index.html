@@ -4,6 +4,9 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Feyerabend Studios</title>
+<link rel="icon" href="logo.svg" type="image/svg+xml">
+<link rel="icon" href="favicon-48.png" sizes="48x48" type="image/png">
+<link rel="apple-touch-icon" href="icon-192.png">
 <style>
   :root {
     --bg: #F3F0F7; --surface: #FFFFFF; --text: #23344A; --muted: #56657A; --accent: #B85A24; --line: #DCD3E6;
@@ -17,7 +20,9 @@
     font: 17px/1.6 system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
   }
   main { max-width: 720px; margin: 0 auto; padding: 40px 20px 64px; }
-  h1 { font-size: 2rem; line-height: 1.2; margin: 0 0 8px; }
+  .head { display: flex; align-items: center; gap: 16px; margin: 0 0 8px; }
+  .head img { width: 64px; height: 64px; border-radius: 50%; box-shadow: 0 6px 18px rgba(30, 20, 50, 0.18); }
+  h1 { font-size: 2rem; line-height: 1.2; margin: 0; }
   h2 { font-size: 1.2rem; margin: 0 0 4px; }
   .meta { color: var(--muted); margin: 0 0 28px; }
   .app { background: var(--surface); border: 1px solid var(--line); border-radius: 16px; padding: 16px 20px; }
@@ -29,7 +34,7 @@
 </head>
 <body>
 <main>
-  <h1>Feyerabend Studios</h1>
+  <div class="head"><img src="logo.svg" alt=""><h1>Feyerabend Studios</h1></div>
   <p class="meta">Small, calm apps and games, made by one person.</p>
 
   <section class="app">
